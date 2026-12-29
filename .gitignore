@@ -1,0 +1,12 @@
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.xlsx
+*.xls
+*.env
+.openai/
+dist/
+清洗备份/
+.DS_Store
+__pycache__/
